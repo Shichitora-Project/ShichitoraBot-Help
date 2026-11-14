@@ -118,6 +118,7 @@
 | ウェブカメラ共有 | `self_video` | ウェブカメラ等を使用したリアルの画面共有を検知します。 | なし | `special` |
 | メッセージ更新制限 | `message_update` | 過度なメッセージ更新を検知します。 | `timeframe`, `messageLimit` | `special` |
 | サーバー参加レイド対策 | `member_join` | 過度なサーバー参加を検知します。 | `timeframe`, `joinLimit` | `special` |
+| 似た名前の参加 | `join_similar_names` | 似た名前のユーザーのサーバー参加を検知します。 | `timeframe`, `joinLimit`, `similarity` | `special` |
 | VC参加レイド対策 | `vc_raid` | 過度なボイスチャットへの参加を検知します。 | `timeframe`, `memberLimit` | `special` |
 | ピン留めスパム対策 | `pin_spam` | 過度なピン留めを検知します。 | `timeframe`, `pinLimit` | `special` |
 | スパム | `spam` | 過度なメッセージ送信を検知します。 | `timeframe`, `messageLimit` | `message` |
