@@ -13,6 +13,7 @@
 | タイトル | 説明 |
 |---------|------|
 | [公式Bot](#公式bot) | 公式が提供しているBotの一覧 |
+| [関連URL一覧](#関連URL一覧) | 関連URL一覧 |
 | [荒らし対策ルール一覧](#荒らし対策ルール一覧) | 荒らし対策のルールとその機能について |
 | [ユーザータイプ数値](#ユーザータイプ数値) | ユーザータイプとその数値について |
 | [使用言語数値](#使用言語数値) | 使用言語に割り当てられている数値について |
@@ -27,6 +28,29 @@
 | 七虎なるくん【VC-1】#9327 | [https://discord.com/oauth2/authorize?client_id=1549403430521667594](https://discord.com/oauth2/authorize?client_id=1549403430521667594) | `1549403430521667594` |
 | 七虎なるくん【VC-2】#2399 | [https://discord.com/oauth2/authorize?client_id=1549403496078381066](https://discord.com/oauth2/authorize?client_id=1549403496078381066) | `1549403496078381066` |
 | 七虎なるくん【VC-3】#9891 | [https://discord.com/oauth2/authorize?client_id=1549403547441963079](https://discord.com/oauth2/authorize?client_id=1549403547441963079) | `1549403547441963079` |
+
+---
+
+## 関連URL一覧
+
+| 機能名 | URL | 説明 |
+|--------|--------|--------|
+| 七虎なるくん | [www.shichitora.dev](https://www.shichitora.dev) | 七虎なるくんの公式ホームページ |
+| 利用規約 | [www.shichitora.dev/terms](https://www.shichitora.dev/terms) | 七虎なるくんの利用規約 |
+| プライバシーポリシー | [www.shichitora.dev/privacy](https://www.shichitora.dev/privacy) | 七虎なるくん関連サービスのプライバシーポリシー |
+| 著作物の利用に関する規定 | [www.shichitora.dev/copyright](https://www.shichitora.dev/copyright) | Shichitora Project関連の著作物の利用に関する規定 |
+| お問い合わせ | [contact.shichitora.dev](https://contact.shichitora.dev) | Shichitora Project運営へのお問い合わせページ |
+| ステータス | [status.shichitora.dev](https://status.shichitora.dev) | 七虎なるくんのステータスの閲覧 |
+| ダッシュボード | [dashboard.shichitora.dev](https://dashboard.shichitora.dev) | 七虎なるくんのダッシュボード |
+| 掲示板 | [board.shichitora.dev](https://board.shichitora.dev) | 七虎なるくんの掲示板サービス |
+| リスト照会 | [lists.shichitora.dev](https://lists.shichitora.dev) | 七虎なるくんのブラックリスト関連情報 |
+| メアドサービス | [mail.shichitora.dev](https://mail.shichitora.dev) | メールアドレスサービス |
+| Web認証アプリ | [authenticator.shichitora.dev](https://authenticator.shichitora.dev/) | Web上で認証アプリを利用できるサービス |
+| 短縮URL | [shorten.shichitora.dev](https://shorten.shichitora.dev), [sctr.one](https://sctr.one) | 短縮URLサービス |
+| ヘルプ | [help.shichitora.dev](https://help.shichitora.dev) | このリポジトリへのリダイレクト |
+| Discord | [invite.shichitora.dev](https://invite.shichitora.dev) | Discordサーバーへのリダイレクト |
+| 認証システム | [auth.shichitora.dev](https://auth.shichitora.dev) | 認証システムで使用するWebページ |
+| 管理者パネル | [admin.shichitora.dev](https://admin.shichitora.dev) | 七虎なるくんを管理するWebページ |
 
 ---
 
