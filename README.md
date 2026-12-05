@@ -87,7 +87,10 @@
 | ボットチャットコマンド | `bot_chat_commands` | ボットチャットコマンドを検知します。 | なし | `other` |
 | 認証トークン | `token` | 認証トークンを削除します。 | なし | `other` |
 | ベアラートークン | `bearer_token` | ベアラートークンを削除します。（非推奨） | なし | `other` |
-| 全体系メンション | `mention` | 全体系メンションを削除します。（分割予定） | なし | `other` |
+| 全員メンション | `everyone_mention` | @everyoneのメンションを削除します。 | なし | `other` |
+| アクティブメンバーメンション | `here_mention` | @hereのメンションを削除します。 | なし | `other` |
+| ゲームメンション | `game_mention` | @gameのメンションを削除します。 | なし | `other` |
+| コマンドメンション | `command_mention` | コマンドメンションを削除します。 | なし | `other` |
 | スポイラースパム | `spoiler_spam` | スポイラースパムを削除します。 | なし | `other` |
 | 処理落ちスパム | `serious_spam` | 処理落ちスパムを削除します。 | なし | `other` |
 | 海外の迷惑スパム | `christ_spam` | 海外の迷惑スパムを削除します。（現在は効果が期待できない） | なし | `other` |
