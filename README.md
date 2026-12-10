@@ -200,7 +200,9 @@
 | 個人情報が含まれるコンテンツ | `private_info_ai` | AIが個人情報が含まれるコンテンツを判定します。 | なし | `ai` |
 | 政治的な内容が含まれるコンテンツ | `political_ai` | AIが政治的な内容が含まれるコンテンツを判定します。 | なし | `ai` |
 | 差別的な内容が含まれるコンテンツ | `discriminatory_ai` | AIが差別的な内容が含まれるコンテンツを判定します。 | なし | `ai` |
-| NSFWファイル検出AI | `nsfw_files_ai` | AIで露骨なメディアファイルを検知します。 | なし | `ai` |
+| 性〇なコンテンツ | `sexy_content_ai` | AIで露骨なメディアファイルを検知します。 | `confidenceThreshold` | `ai` |
+| ポ〇ノコンテンツ | `porn_content_ai` | AIで露骨なメディアファイルを検知します。 | `confidenceThreshold` | `ai` |
+| 二次元成人向けコンテンツ | `hentai_content_ai` | AIで露骨なメディアファイルを検知します。 | `confidenceThreshold` | `ai` |
 | カスタムルール | `custom` | 独自の条件でカスタムルールを作成します。 | `rules`（ルールごとの `regex`・`addPoint`・`enabled`） | `custom` |
 | 特定文字スパム | `specific_char_spam` | 特定の文字の使用回数を制限します。 | `targets`（対象文字 `char` と各文字の上限 `limit`） | `restrict` |
 | メンション制限 | `mention_restrict` | 特定のメンションしか受け付けないようにします。 | `config.user/role/game/channel`（各 `enabled`・`ids`） | `restrict` |
