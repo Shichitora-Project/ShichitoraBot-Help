@@ -25,9 +25,11 @@
 | ボット名 | 導入URL | Bot ID |
 |--------|--------|--------|
 | 七虎なるくん#2626 | [https://discord.com/oauth2/authorize?client_id=1350156436562514043](https://discord.com/oauth2/authorize?client_id=1350156436562514043) | `1350156436562514043` |
-| 七虎なるくん【VC-1】#9327 | [https://discord.com/oauth2/authorize?client_id=1549403430521667594](https://discord.com/oauth2/authorize?client_id=1549403430521667594) | `1549403430521667594` |
-| 七虎なるくん【VC-2】#2399 | [https://discord.com/oauth2/authorize?client_id=1549403496078381066](https://discord.com/oauth2/authorize?client_id=1549403496078381066) | `1549403496078381066` |
-| 七虎なるくん【VC-3】#9891 | [https://discord.com/oauth2/authorize?client_id=1549403547441963079](https://discord.com/oauth2/authorize?client_id=1549403547441963079) | `1549403547441963079` |
+| 七虎なるくん VC-1#9327 | [https://discord.com/oauth2/authorize?client_id=1549403430521667594](https://discord.com/oauth2/authorize?client_id=1549403430521667594) | `1549403430521667594` |
+| 七虎なるくん VC-2#2399 | [https://discord.com/oauth2/authorize?client_id=1549403496078381066](https://discord.com/oauth2/authorize?client_id=1549403496078381066) | `1549403496078381066` |
+| 七虎なるくん VC-3#9891 | [https://discord.com/oauth2/authorize?client_id=1549403547441963079](https://discord.com/oauth2/authorize?client_id=1549403547441963079) | `1549403547441963079` |
+| 七虎なるくん VC-4#9039 | [https://discord.com/oauth2/authorize?client_id=1581666019909312534](https://discord.com/oauth2/authorize?client_id=1581666019909312534) | `1581666019909312534` |
+| 七虎なるくん VC-5#4512 | [https://discord.com/oauth2/authorize?client_id=1581666088989630487](https://discord.com/oauth2/authorize?client_id=1581666088989630487) | `1581666088989630487` |
 
 ---
 
